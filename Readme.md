@@ -59,8 +59,7 @@ A RESTful API for managing tasks with JWT-based authentication, built with Sprin
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
-cd FuseCode
+git clone https://github.com/RafiAhmedMangrio/FuseCode.git
 ```
 
 ### 2. Build the project
